@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MODERN CALC · glassmorphism + science</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <div class="theme-toggle">
+    <button id="themeSwitcher">
+      <i class="fas fa-sun"></i> / <i class="fas fa-moon"></i>
+    </button>
+  </div>
+
+  <div class="calculator-wrapper">
+    <div class="calculator-card">
+      <div class="display-area">
+        <div class="expression" id="expression"> </div>
+        <div class="main-display" id="resultDisplay">0</div>
+        <div class="preview" id="preview"> </div>
+      </div>
+
+      <div class="keypad">
+        <div class="row">
+          <button class="btn special" data-action="mc"><i class="fas fa-memory"></i> MC</button>
+          <button class="btn special" data-action="mr"><i class="fas fa-arrow-right"></i> MR</button>
+          <button class="btn special" data-action="m-plus"><i class="fas fa-plus"></i> M+</button>
+          <button class="btn special" data-action="m-minus"><i class="fas fa-minus"></i> M-</button>
+          <button class="btn special" data-action="sqrt"><i class="fas fa-square-root-alt"></i></button>
+        </div>
+        <div class="row">
+          <button class="btn special" data-action="x2">x²</button>
+          <button class="btn special" data-action="power">x^</button>
+          <button class="btn special" data-action="percent">%</button>
+          <button class="btn special" data-action="sin">sin</button>
+          <button class="btn special" data-action="cos">cos</button>
+          <button class="btn special" data-action="tan">tan</button>
+        </div>
+        <div class="row">
+          <button class="btn" data-value="7">7</button>
+          <button class="btn" data-value="8">8</button>
+          <button class="btn" data-value="9">9</button>
+          <button class="btn special" data-action="add"><i class="fas fa-plus"></i></button>
+          <button class="btn special" data-action="clear">C</button>
+        </div>
+        <div class="row">
+          <button class="btn" data-value="4">4</button>
+          <button class="btn" data-value="5">5</button>
+          <button class="btn" data-value="6">6</button>
+          <button class="btn special" data-action="subtract"><i class="fas fa-minus"></i></button>
+          <button class="btn special" data-action="backspace"><i class="fas fa-delete-left"></i></button>
+        </div>
+        <div class="row">
+          <button class="btn" data-value="1">1</button>
+          <button class="btn" data-value="2">2</button>
+          <button class="btn" data-value="3">3</button>
+          <button class="btn special" data-action="multiply"><i class="fas fa-times"></i></button>
+          <button class="btn special" data-action="divide"><i class="fas fa-divide"></i></button>
+        </div>
+        <div class="row">
+          <button class="btn" data-value="0">0</button>
+          <button class="btn" data-value=".">.</button>
+          <button class="btn equal" data-action="equals" id="equalBtn"><i class="fas fa-equals"></i></button>
+        </div>
+      </div>
+    </div>
+
+    <div class="history-panel">
+      <div class="history-header">
+        <span><i class="fas fa-history"></i> History</span>
+        <button id="clearHistoryBtn"><i class="fas fa-trash-alt"></i></button>
+      </div>
+      <ul class="history-list" id="historyList">
+      </ul>
+    </div>
+  </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
